@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frédéric Beaupré · Deep learning for biology</title>
+  <meta name="description" content="Frédéric Beaupré, Ph.D. candidate developing self-supervised foundation models, generative models and probabilistic methods for discovery in biological imaging.">
+  <meta property="og:title" content="Frédéric Beaupré · Deep learning for biology">
+  <meta property="og:description" content="Self-supervised foundation models, generative models and probabilistic methods for discovery in biological imaging.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fredbeaupre.github.io/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">FB</a>
+    <div class="nav-links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#software">Software</a>
+      <a href="#experience">Experience</a>
+      <a href="cv.pdf">CV</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top" class="wrap">
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <h1>Frédéric Beaupré</h1>
+        <p class="tagline">Deep learning for discovery in biology.</p>
+      </div>
+      <img src="photo.jpg" alt="Frédéric Beaupré" class="avatar" width="144" height="144">
+    </div>
+    <p class="lede">
+      Ph.D. candidate at Université Laval, supervised by Christian Gagné (Canada CIFAR AI Chair, Mila)
+      and Flavie Lavoie-Cardinal (CERVO Brain Research Centre). I build self-supervised foundation
+      models, generative models and probabilistic methods that find rare, unlabelled phenotypes
+      in noisy biological data, and I put them to work inside automated microscopes.
+    </p>
+    <p class="status">
+      <span class="dot"></span>
+      Open to research scientist roles in AI for the life sciences, starting early 2027.
+    </p>
+    <div class="links">
+      <a href="mailto:frederic.beaupre.3@ulaval.ca">Email</a>
+      <a href="https://scholar.google.ca/citations?user=rSqgsGgAAAAJ&hl=en">Scholar</a>
+      <a href="https://github.com/fredbeaupre">GitHub</a>
+      <a href="https://www.linkedin.com/in/fr%C3%A9d%C3%A9ric-beaupr%C3%A9-bba66718a/">LinkedIn</a>
+      <a href="cv.pdf">CV (PDF)</a>
+      <a href="resume.pdf">Resume (PDF)</a>
+    </div>
+  </header>
+
+
+  <!-- ============ RESEARCH ============ -->
+  <section id="research">
+    <h2>Research</h2>
+    <p class="section-intro">
+      My thesis follows one path: from detecting rare events we already know, to representations
+      rich enough to capture structures we don't know yet, to a principled way of discovering what
+      changes between populations.
+    </p>
+
+    <div class="cards">
+      <article class="card">
+        <p class="kicker">01 · Detection</p>
+        <h3>Positive-unlabeled learning</h3>
+        <p>A spatio-temporal 3D U-Net that detects faint synaptic calcium transients from sparse
+        annotations. Unlabeled data improved detection of the dimmest events, reached inter-expert
+        agreement, and generalized to a second microscope without fine-tuning.</p>
+        <p class="venue"><em>Digital Discovery</em>, 2025 · co-first author ·
+          <a href="https://pubs.rsc.org/dd/article/4/1/105/846117/Quantitative-analysis-of-miniature-synaptic">paper</a></p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">02 · Representation</p>
+        <h3>STED-FM</h3>
+        <p>A Vision Transformer foundation model for super-resolution microscopy, pre-trained with
+        masked autoencoding on nearly one million STED images. Used for unsupervised analysis,
+        diffusion-based generation, latent attribute manipulation and closed-loop acquisition
+        with bandits and reinforcement learning.</p>
+        <p class="venue"><em>Nature Methods</em>, 2026 · co-first author ·
+          <a href="https://doi.org/10.1038/s41592-026-03358-6">paper</a> ·
+          <a href="https://flclab.github.io/stedfm/">project page</a></p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">03 · Discovery</p>
+        <h3>X-Phlow</h3>
+        <p>Paired normalizing flows score each observation by the log-likelihood ratio between
+        control and target populations, grounding phenotype discovery in exact density estimation.
+        Revealed uncharacterized F-actin phenotypes, age-related synaptic changes and progressive
+        phenotypes in an ALS model.</p>
+        <p class="venue">In preparation · first author</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="note">† equal contribution · full list on
+      <a href="https://scholar.google.ca/citations?user=rSqgsGgAAAAJ&hl=en">Google Scholar</a></p>
+
+    <ol class="pubs">
+      <li>
+        <p class="pub-title"><a href="https://doi.org/10.1038/s41592-026-03358-6">A self-supervised foundation model for robust and generalizable representation learning in STED microscopy</a></p>
+        <p class="pub-authors">Bilodeau, A.†, <strong>Beaupré, F.</strong>†, Chabbert, J., Thériault, K., Deschênes, A., Bellavance, J.-M., Lessard, K., Bernatchez, R., De Koninck, P., Gagné, C., Lavoie-Cardinal, F.</p>
+        <p class="pub-venue"><em>Nature Methods</em> (2026)
+          <span class="tags">
+            <a href="https://doi.org/10.1038/s41592-026-03358-6">paper</a>
+            <a href="https://github.com/FLClab/STED-FM">code</a>
+            <a href="https://doi.org/10.5281/zenodo.15608143">data</a>
+            <a href="https://flclab.github.io/stedfm/">website</a>
+          </span>
+        </p>
+      </li>
+      <li>
+        <p class="pub-title">Explainable phenotype discovery via paired normalizing flows</p>
+        <p class="pub-authors"><strong>Beaupré, F.</strong>, Bilodeau, A., Chabbert, J., Pelletier-Rioux, A., Bellavance, J.-M., Hložek, R., Gagné, C., Lavoie-Cardinal, F.</p>
+        <p class="pub-venue">In preparation (2026)</p>
+      </li>
+      <li>
+        <p class="pub-title">Ca<sup>2+</sup> transient detection and segmentation with the Astronomically motivated algorithm for Background Estimation And Transient Segmentation (Astro-BEATS)</p>
+        <p class="pub-authors">Fan, B., Bilodeau, A., <strong>Beaupré, F.</strong>, Wiesner, T., Gagné, C., Lavoie-Cardinal, F., Hložek, R.</p>
+        <p class="pub-venue"><em>Neurophotonics</em> (2026, accepted)
+          <span class="tags"><a href="https://arxiv.org/abs/2603.22311">arXiv</a></span>
+        </p>
+      </li>
+      <li>
+        <p class="pub-title"><a href="https://pubs.rsc.org/dd/article/4/1/105/846117/Quantitative-analysis-of-miniature-synaptic">Quantitative analysis of miniature synaptic calcium transients using positive unlabeled deep learning</a></p>
+        <p class="pub-authors"><strong>Beaupré, F.</strong>†, Bilodeau, A.†, Wiesner, T., Leclerc, G., Lemieux, M., Nadeau, G., Castonguay, K., Fan, B., Labrecque, S., Hložek, R., De Koninck, P., Gagné, C., Lavoie-Cardinal, F.</p>
+        <p class="pub-venue"><em>Digital Discovery</em> (2025)
+          <span class="tags"><a href="https://pubs.rsc.org/dd/article/4/1/105/846117/Quantitative-analysis-of-miniature-synaptic">paper</a></span>
+        </p>
+      </li>
+      <li>
+        <p class="pub-title">Neural stem cell quiescence and activation dynamics are regulated by feedback input from their progeny under homeostatic and regenerative conditions</p>
+        <p class="pub-authors">Marymonchyk, A., Rodriguez-Aller, R., Willis, A., <strong>Beaupré, F.</strong>, Warsi, S., Snapyan, M., Clavet-Fournier, V., Lavoie-Cardinal, F., Kaplan, D. R., Miller, F. D., Saghatelyan, A.</p>
+        <p class="pub-venue"><em>Cell Stem Cell</em> (2025)
+          <span class="tags"><a href="https://pubmed.ncbi.nlm.nih.gov/39919748/">paper</a></span>
+        </p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ SOFTWARE & DATA ============ -->
+  <section id="software">
+    <h2>Software &amp; data</h2>
+    <ul class="list">
+      <li>
+        <a href="https://github.com/FLClab/STED-FM"><strong>STED-FM</strong></a>:
+        open-source Python package with pre-trained foundation-model weights and code for
+        pre-training and downstream tasks.
+      </li>
+      <li>
+        <a href="https://flclab.github.io/stedfm/"><strong>Six public datasets</strong></a>
+        on Zenodo, including the ~1M-crop STED-FM pre-training set, synaptic protein segmentation,
+        synaptic development, F-actin conformations, denoising and super-resolution.
+      </li>
+      <li>
+        <strong>LLM-maintained research wiki</strong>: designed a shared lab wiki maintained by a
+        Claude Code agent, with skills that ingest papers, answer questions with citations and check
+        consistency. Used across the lab (20+ members).
+      </li>
+      <li>
+        <strong>Training Hub</strong>: full-stack Python app (FastAPI, SQLite, pandas) on Garmin data
+        with a fully local LLM coach (Ollama) that uses tool calling over the activity database.
+      </li>
+      <li>
+        <a href="https://www.flc-lab.com/"><strong>FLC-Lab website</strong></a>: designed and built in React.
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="row">
+        <span class="when">2021 – now</span>
+        <div><strong>Graduate Researcher</strong>, Université Laval (CERVO, IID)
+          <p>Self-supervised learning, generative modelling and phenotype discovery for
+          super-resolution microscopy. Teaching assistant in graduate ML and deep learning courses.</p></div>
+      </div>
+      <div class="row">
+        <span class="when">2021</span>
+        <div><strong>Research Intern, NLP</strong>, Mila (Jackie Cheung's lab)
+          <p>Abstractive summarization and decoding of neural sequence models.</p></div>
+      </div>
+      <div class="row">
+        <span class="when">2021</span>
+        <div><strong>Software Developer Intern</strong>, Coveo
+          <p>Salesforce integration team, enterprise search and AI.</p></div>
+      </div>
+      <div class="row">
+        <span class="when">2020 – 21</span>
+        <div><strong>Full-Stack Developer</strong>, National
+          <p>Business software in PHP (Symfony), MySQL and React.</p></div>
+      </div>
+    </div>
+
+    <h2 class="sub">Education</h2>
+    <div class="timeline">
+      <div class="row">
+        <span class="when">2022 – now</span>
+        <div><strong>Ph.D., Biophotonics / Deep Learning</strong>, Université Laval
+          <p><em>Discovering Phenotypic Changes in Heterogeneous Bioimaging Data with
+          Self-Supervised and Probabilistic Deep Learning</em>. Submission December 2026.</p></div>
+      </div>
+      <div class="row">
+        <span class="when">2021 – 2022</span>
+        <div><strong>M.Sc., Biophotonics</strong>, Université Laval
+          <p>Fast-tracked to the Ph.D. after one year.</p></div>
+      </div>
+      <div class="row">
+        <span class="when">2017 – 2021</span>
+        <div><strong>B.Sc., Physics and Computer Science</strong>, McGill University</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>Québec City, Canada · Canadian citizen, TN-eligible for U.S. roles ·
+    <a href="mailto:frederic.beaupre.3@ulaval.ca">frederic.beaupre.3@ulaval.ca</a></p>
+  <p class="muted">Last updated December 2026</p>
+</footer>
+
+</body>
+</html>
